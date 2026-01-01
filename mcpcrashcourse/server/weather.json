@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "C:\\Users\\piyus\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--frozen",
+        "--with",
+        "mcp[cli]",
+        "mcp",
+        "run",
+        "C:\\utube project\\MCP\\mcpcrashcourse\\server\\weather.py"
+      ]
+    }
+  }
+}
